@@ -1,0 +1,16 @@
+C:\Users\alica\OneDrive\Desktop\task all\bin\Debug\net10.0\task all.exe
+C:\Users\alica\OneDrive\Desktop\task all\bin\Debug\net10.0\task all.deps.json
+C:\Users\alica\OneDrive\Desktop\task all\bin\Debug\net10.0\task all.runtimeconfig.json
+C:\Users\alica\OneDrive\Desktop\task all\bin\Debug\net10.0\task all.runtimeconfig.dev.json
+C:\Users\alica\OneDrive\Desktop\task all\bin\Debug\net10.0\task all.dll
+C:\Users\alica\OneDrive\Desktop\task all\bin\Debug\net10.0\task all.pdb
+C:\Users\alica\OneDrive\Desktop\task all\obj\Debug\net10.0\task all.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alica\OneDrive\Desktop\task all\obj\Debug\net10.0\task all.AssemblyInfoInputs.cache
+C:\Users\alica\OneDrive\Desktop\task all\obj\Debug\net10.0\task all.AssemblyInfo.cs
+C:\Users\alica\OneDrive\Desktop\task all\obj\Debug\net10.0\task all.csproj.CoreCompileInputs.cache
+C:\Users\alica\OneDrive\Desktop\task all\obj\Debug\net10.0\task all.dll
+C:\Users\alica\OneDrive\Desktop\task all\obj\Debug\net10.0\refint\task all.dll
+C:\Users\alica\OneDrive\Desktop\task all\obj\Debug\net10.0\task all.pdb
+C:\Users\alica\OneDrive\Desktop\task all\obj\Debug\net10.0\task all.genruntimeconfig.cache
+C:\Users\alica\OneDrive\Desktop\task all\obj\Debug\net10.0\ref\task all.dll
+C:\Users\alica\OneDrive\Desktop\task all\obj\Debug\net10.0\task all.csproj.Up2Date
